@@ -458,7 +458,7 @@ $("fAdd").onclick=()=>{
   const v=$("inFriend").value.trim();
   if(friends.length>=1){$("fMsg").textContent="친구는 최대 1명까지 같이 볼 수 있어요.";return}
   const st=parseState(v);
-  if(!st){$("fMsg").textContent="올바른 눈사람 공방 공유 링크가 아니에요.";return}
+  if(!st){$("fMsg").textContent="올바른 마이스노우맨 공유 링크가 아니에요.";return}
   const {balls,eyes,esize,eyec,nose,mouth,arm,glove,glovec,hat,glass,scarf,btn,btnc,owner,sname}=st;
   friends.push({balls,eyes,esize,eyec,nose,mouth,arm,glove,glovec,hat,glass,scarf,btn,btnc,owner,sname,lines:[]});
   $("inFriend").value="";$("fMsg").textContent="";renderFriends();ui();
