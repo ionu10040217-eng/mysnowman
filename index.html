@@ -428,7 +428,7 @@ function render(){
   nb.className=hasName?"has":"";nb.textContent=hasName?"":(friends.length?"마을 이름":"이름 쓰기");
   nb.setAttribute("aria-label",hasName?"이름 수정":"이름 쓰기");
   const tt=S.owner&&S.sname?S.owner+"님의 "+S.sname:S.owner?S.owner+"님의 눈사람":S.sname;
-  document.title=tt?tt+" - 눈사람 공방":"눈사람 공방";
+  document.title=tt?tt+" - 마이스노우맨":"마이스노우맨";
   paint();
 }
 let ratio=0,mode=0,incName=true;
